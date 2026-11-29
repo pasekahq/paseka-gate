@@ -83,5 +83,5 @@ Copyright (C) 2026 the paseka-gate contributors.
 Licensed under the [GNU Affero General Public License v3.0 only](LICENSE) (SPDX: `AGPL-3.0-only`).
 If you run a modified gate for users over a network, section 13 asks you to offer them its source.
 
-Contributions are accepted under the same license with a DCO sign-off; see
+Contributions are accepted under the same license (AGPL-3.0-only); there is no CLA and no sign-off is required. See
 [CONTRIBUTING.md](CONTRIBUTING.md). Security issues: see [SECURITY.md](SECURITY.md).
