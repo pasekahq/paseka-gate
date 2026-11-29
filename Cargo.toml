@@ -15,7 +15,7 @@ paseka-proto = { path = "crates/paseka-proto" }
 paseka-core = { path = "crates/paseka-core" }
 paseka-conformance = { path = "crates/paseka-conformance" }
 base64 = { version = "0.23", default-features = false, features = ["std"] }
-ed25519-dalek = { version = "2", default-features = false, features = ["std", "fast"] }
+ed25519-dalek = { version = "3", default-features = false, features = ["fast"] }
 serde = { version = "1", default-features = false, features = ["std", "derive"] }
 serde_json = { version = "1", default-features = false, features = ["std"] }
 sha2 = { version = "0.10", default-features = false, features = ["std"] }
