@@ -42,3 +42,4 @@ what the gate records and shows, not how the agent is set up.
 | [0020](0020-pairing-sas-and-unverified-peers-capped-at-t1.md) | The pairing SAS binds both addresses; trust above T1 needs a verified peer unless the owner turns that off |
 | [0021](0021-registry-detectors-and-audience-defaults.md) | One-time codes, vault secrets, private links and chats are registry detectors; chats and own messages default to Allow towards their audience |
 | [0022](0022-telegram-keys-in-config-and-consent-bot-modes.md) | Telegram keys are config settings checked live at the ceremony; a shared consent bot resolves the tenant by the signed user id |
+| [0023](0023-ed25519-dalek-3.md) | ed25519-dalek 3 on curve25519-dalek 5.1, fixing RUSTSEC-2026-0620 |
