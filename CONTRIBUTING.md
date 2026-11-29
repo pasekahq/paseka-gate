@@ -22,8 +22,9 @@ python3 ci/broad_check.py
 cargo deny check advisories bans licenses sources
 ```
 CI also runs gitleaks over the full history, MSRV, the static musl build with size and dependency
-budgets, the conformance attacks and a reproducible-build check. `main` is protected: every change
-lands through a pull request with green CI.
+budgets, the conformance attacks and a reproducible-build check. A change under `.github/` also runs
+workflow-lint: zizmor (findings go to code scanning) and actionlint (errors fail the check). `main`
+is protected: every change lands through a pull request with green CI.
 
 ## License
 `paseka-gate` is licensed under [AGPL-3.0-only](LICENSE). Contributions are accepted under that license.
