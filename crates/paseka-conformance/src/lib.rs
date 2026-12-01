@@ -141,4 +141,4 @@ fn all(outcomes: impl IntoIterator<Item = Outcome>) -> Outcome {
         .unwrap_or(Outcome::Pass)
 }
 
-// ci-measure probe 1 (h_d1a75c53), do not merge
+// ci-measure probe 2 (h_d1a75c53), do not merge
