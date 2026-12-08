@@ -38,7 +38,7 @@ reference). Automatic checks only ever add friction; they never release free tex
 
 ## Works with any agent
 
-One MCP server serves every agent: a custom Rust agent (ulei), Hermes, Claude Code, Codex, or
+One MCP server serves every agent: a custom Rust agent (paseka engine), Hermes, Claude Code, Codex, or
 any model with a tool loop. Non-MCP clients use the same contract over HTTP. Connecting is
 described in [docs/AGENT-SETUP.md](docs/AGENT-SETUP.md), including what each setup can and
 cannot guarantee.
