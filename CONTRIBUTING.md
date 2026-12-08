@@ -25,6 +25,7 @@ CI also runs gitleaks over the full history, MSRV, the static musl build with si
 budgets, the conformance attacks and a reproducible-build check. A change under `.github/` also runs
 workflow-lint: zizmor (findings go to code scanning) and actionlint (errors fail the check). `main`
 is protected: every change lands through a pull request with green CI.
+Link the issue in the PR description with `Fixes #N` so it closes on merge.
 
 ## License
 `paseka-gate` is licensed under [AGPL-3.0-only](LICENSE). Contributions are accepted under that license.
